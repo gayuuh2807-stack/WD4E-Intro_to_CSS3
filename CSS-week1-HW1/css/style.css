@@ -1,4 +1,41 @@
 body{
   font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   font-size: 150%;
+  background-color: azure;
+}
+li{
+  display: inline-block;
+  width:20%;
+  border: 2px solid black;
+  outline: #4CAF50 solid 12px;
+  background-color: khaki;
+  margin: 2.5%;  
+  padding: 20px;
+  text-align: center;
+  overflow-wrap: break-word;
+}
+ul{
+  text-align: center;
+  
+}
+p{
+  color: rgb(186, 65, 65);
+
+}
+h1{
+  display:block;
+  background-size: ;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  text-align: center;
+
+}
+header img{
+  display: block;
+  margin: 0 auto;
+  border: 2px solid black;
+  border-radius: 15px;
+}
+div img {
+  display:inline;
+  
 }
